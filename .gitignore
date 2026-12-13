@@ -1,0 +1,11 @@
+.venv/
+data/
+*.pdf
+*.xlsx
+__pycache__/
+
+# regenerable caches and logs
+**/cache/
+*.log
+~$*
+.DS_Store

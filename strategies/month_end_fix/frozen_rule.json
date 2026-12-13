@@ -1,0 +1,31 @@
+{
+ "beta_bp_per_bp": 0.012934123434759467,
+ "stop_bp": 47.58809302024655,
+ "threshold": "|beta*x| > firm median round-trip cost of the pair",
+ "round_trip_cost_bp": {
+  "EURUSD": 1.82,
+  "GBPUSD": 1.52,
+  "AUDUSD": 3.32,
+  "USDCAD": 1.68,
+  "USDJPY": 1.38
+ },
+ "entry": "16:03 London",
+ "exits": [
+  "16:15",
+  "16:20",
+  "16:25",
+  "16:30",
+  "16:35",
+  "16:40",
+  "16:45"
+ ],
+ "signal": "US500 log return, previous month-end 16:00 NY close -> 10:55 NY on the last US business day",
+ "min_abs_us500_mtd_bp_to_trade": {
+  "EURUSD": 140.71305327958208,
+  "GBPUSD": 117.51859394778283,
+  "AUDUSD": 256.68534993857827,
+  "USDCAD": 129.88897225807577,
+  "USDJPY": 106.69451292627652
+ },
+ "fitted_on": "2016-12..2021-12"
+}
